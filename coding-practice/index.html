@@ -24,14 +24,31 @@
 
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
 
+		<!-- Google Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+			rel="stylesheet"
+		/>
+
 		<!-- Load our CSS -->
 		<link rel="stylesheet" href="style.css" />
 	</head>
 	<body>
-		<nav class="navbar navbar-expand-lg bg-body-tertiary">
-			<span><span class="red">CODE RED:</span> Baltimore's Climate Divide</span>
-			</div>
+		<nav class="navbar navbar-expand-lg">
+			<span class="nav-logo"><span class="red">CODE RED:</span> Baltimore's Climate Divide</span>
 		</nav>
+
+		<div class="hero-container">
+			<img class="hero-image" src="images/SoniaHug_StreetView.jpg" />
+			<div class="overlay">
+				<div class="hero-hede">
+					Heat & Inequality
+					<div class="hero-sub">In Baltimore, the burden of rising temps isn't shared.</div>
+				</div>
+			</div>
+		</div>
 
 		<!-- Start container -->
 		<div class="container">
@@ -73,14 +90,32 @@
 
 			<!-- This is a row split into three columns for use when needed -->
 			<!-- Easily change columns using bootstrap grid system https://getbootstrap.com/docs/4.0/layout/grid/ -->
-
-			<div class="row">
-				<div class="col-sm">One of three columns</div>
-				<div class="col-sm">One of three columns</div>
-				<div class="col-sm">One of three columns</div>
-			</div>
 		</div>
 		<!-- //End container -->
+
+		<img src="images/SolomonSimmons.jpg" class="hero-image" />
+
+		<div class="container">
+			<div class="row">
+				<p class="chapter-head">Chapter Headline</p>
+
+				<p>
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum aliquam erat sit amet odio dapibus,
+					pellentesque varius libero eleifend. Etiam rutrum, nisi et blandit dictum, ipsum nunc eleifend diam, a
+					venenatis nulla dolor nec magna. Nulla facilisi. Vestibulum ante ipsum primis in faucibus orci luctus et
+					ultrices posuere cubilia Curae; Nunc ac leo nunc. Proin eu porttitor quam, nec eleifend lacus. Maecenas vel
+					nibh at lectus tristique pellentesque. Pellentesque ut posuere nunc. Vestibulum nec purus eget tortor iaculis
+					ultrices. Nunc sit amet fringilla enim. Cras sed lorem felis. Fusce accumsan quam a mauris dapibus, et
+					bibendum urna semper. Suspendisse ut mauris in tellus hendrerit congue eget non sapien. Maecenas fringilla
+					ullamcorper bibendum. Maecenas convallis interdum libero quis lobortis.
+				</p>
+
+				<div class="quote">
+					"Environmntal justice and climate change are inextricably linked."
+					<p class="quote-attr">- Sacoby Wilson, University of Maryland public health professor</p>
+				</div>
+			</div>
+		</div>
 
 		<!-- Footer -->
 		<div class="footer">
