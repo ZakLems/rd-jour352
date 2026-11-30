@@ -3,13 +3,12 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Razak Diallo</title>
-
-		<!--Bootstrap CSS-->
+		<title>Razak Diallo Resume</title>
+		<!--Bootstrap CSS and JS-->
 		<link
-			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
 			rel="stylesheet"
-			integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+			integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
 			crossorigin="anonymous"
 		/>
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
@@ -17,109 +16,411 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Fira+Sans+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
 			rel="stylesheet"
 		/>
+
 		<link rel="stylesheet" href="style.css" />
 	</head>
+
 	<body>
-		<!--Hero-->
-		<section id="hero" class="vh-100">
-			<div class="text-center w-100">
-				<h1 class="display-1 fw-bold mb-0">Razak Diallo</h1>
-				<h2>Journalist</h2>
+		<nav id="navbar" class="reveal navbar navbar-expand-lg sticky-top">
+			<div class="container-fluid">
+				<span class="navbar-brand mb-0 h1"><span>Razak Diallo</span> <span class="line"></span></span
+				><button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#navbarNavAltMarkup"
+					aria-controls="navbarNavAltMarkup"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<i class="bi bi-list"></i>
+				</button>
+				<div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+					<div class="navbar-nav">
+						<a class="nav-link" href="#about"><span>About</span></a>
+						<a class="nav-link" href="#experience"><span>Experience</span></a>
+						<a class="nav-link" href="#skills"><span>Skills</span></a>
+					</div>
+				</div>
 			</div>
-		</section>
-
-		<nav id="navbar" class="navbar navbar-expand-sm justify-content-center">
-			<div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
-				<ul class="nav nav-justified">
-					<li class="nav-item">
-						<a class="nav-link" aria-current="page" href="#content">Home</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" aria-current="page" href="#content">Writing</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="#">Projects</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="#">About</a>
-					</li>
-				</ul>
-			</div>
-			<button
-				class="navbar-toggler"
-				type="button"
-				data-bs-toggle="collapse"
-				data-bs-target="#navbarSupportedContent"
-				aria-controls="navbarSupportedContent"
-				aria-expanded="false"
-				aria-label="Toggle navigation"
-			>
-				<i class="bi bi-pen">Menu</i>
-			</button>
 		</nav>
+		<div class="container-lg" data-bs-spy="scroll" data-bs-target="#navbar">
+			<main>
+				<div id="hero" class="paperShadow row align-content-center">
+					<div class="col-12"><h1>Razak Diallo</h1></div>
+					<div class="col-12"><span class="line"></span></div>
+					<div class="col-12"><h2>Digital Journalist</h2></div>
+					<div class="col-12">
+						<ul class="nav nav-fill flex-column flex-sm-row">
+							<li class="nav-item">
+								<a class="nav-link" href="#about"><span>About</span></a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#experience"><span>Experience</span></a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#skills"><span>Skills</span></a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<!--About-->
+				<div id="about" class="scrollAnchor">
+					<section id="about" class="paperShadow">
+						<div class="container">
+							<div class="row justify-content-center align-content-center">
+								<div class="taped paperShadow col-6 col-md-3">
+									<img src="razak.jpg" class="img-fluid mx-auto" alt="A picture of Razak" />
+								</div>
+								<div class="col-12 col-md-6 align-content-center">
+									<p class="lead text-center text-md-start">
+										Hi, I'm Razak! I'm a journalist based in Upper Marlboro. I love
+										<span class="underline">learning</span> about the world and finding new ways to present what I’ve
+										learned.
+									</p>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
 
-		<div id="na">
-			<div id="content" class="container">
-				<!--bunch o'bull-->
-				<br /><br /><br /><br /><br /><br /><br /><br /><br />
-				<div class="sectionHeader">Experience</div>
+				<!--Work Experience-->
+				<div class="scrollAnchor" id="experience">
+					<section class="paperShadow">
+						<span></span>
+						<h2><span class="underline">Experience</span></h2>
+						<div class="container my-5">
+							<div class="row row-cols-1 row-cols-md-2 g-5 align-content-center">
+								<div class="col">
+									<div class="card organization">
+										<div class="card-header align-content-center">
+											<h3 class="card-title h5">The Washington Informer</h3>
+											<p class="card-subtitle text-body-secondary">Washington, D.C.</p>
+										</div>
+										<div class="card-body">
+											<div class="accordion accordion-flush" id="expWI">
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#wiI"
+															aria-expanded="false"
+															aria-controls="wiI"
+														>
+															<div class="role">
+																<h4>Reporting Intern</h4>
+																<p class="text-body-secondary">June 2026 - August 2026</p>
+															</div>
+														</button>
+													</div>
+													<div id="wiI" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															<ul class="list-group list-group-flush">
+																<li class="list-group-item">
+																	Covered Prince George’s County for a historically Black newspaper based in Ward 8.
+																	Attended a town hall about a proposed local development and a discussion between local
+																	organizers and a congressional representative. Began reporting for a piece about
+																	funding for summer youth enrichment programs in the area, tracking grant information
+																	and filing FOIA requests.
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col">
+									<div class="card organization">
+										<div class="card-header align-content-center">
+											<h3 class="card-title h5">Washington Business Journal</h3>
+											<p class="card-subtitle text-body-secondary">Rosslyn, VA</p>
+										</div>
+										<div class="card-body">
+											<div class="accordion accordion-flush" id="expWBJ">
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#wbjI"
+															aria-expanded="false"
+															aria-controls="wbjI"
+														>
+															<div class="role">
+																<h4>Reporting Intern</h4>
+																<p class="text-body-secondary">June 2025 - August 2025</p>
+															</div>
+														</button>
+													</div>
+													<div id="wbjI" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															<ul class="list-group list-group-flush">
+																<li class="list-group-item">
+																	Covered topics concerning business owners in Greater Washington by tracking D.C. deed
+																	transfers, attending city council meetings and talking to business owners.
+																</li>
+																<li class="list-group-item">
+																	Reported on the Smithsonian’s dispute with Congress over the Discovery Space Shuttle,
+																	a women’s retail business incubator in Bowie, Maryland and the D.C. RENTAL Act.
+																	Completed profiles on local businesses and Q&As with local business owners.
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col">
+									<div class="card organization">
+										<div class="card-header align-content-center">
+											<h3 class="card-title h5">Capital News Service</h3>
+											<p class="card-subtitle text-body-secondary">University of Maryland, College Park</p>
+										</div>
+										<div class="card-body">
+											<div class="accordion accordion-flush" id="expCNS">
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#cnsI"
+															aria-expanded="false"
+															aria-controls="cnsI"
+														>
+															<div class="role">
+																<h4>Broadcast Graphics Designer</h4>
+																<p class="text-body-secondary">
+																	August 2024 - December 2024 <br />
+																	August 2026 - November 2026
+																</p>
+															</div>
+														</button>
+													</div>
+													<div id="cnsI" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															<ul class="list-group list-group-flush">
+																<li class="list-group-item">
+																	Updated data-driven live graphics for key races in the 2026 midterm elections by
+																	utilizing APIs. Creating additional live graphics to track party-line composition of
+																	Congress and county/district level returns.
+																</li>
+																<li class="list-group-item">
+																	Designed data-driven live graphics for key races during the 2024 general election with
+																	Viz Flowics. On election night, led a data entry team and ran graphics. Assisted in
+																	creating virtual studio environments using Blender 3D.
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col">
+									<div class="card organization">
+										<div class="card-header align-content-center">
+											<h3 class="card-title h5">The Black Explosion</h3>
+											<p class="card-subtitle text-body-secondary">University of Maryland, College Park</p>
+										</div>
+										<div class="card-body">
+											<div class="accordion accordion-flush" id="expBe">
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#beEIC"
+															aria-expanded="false"
+															aria-controls="beEIC"
+														>
+															<div class="role">
+																<h4>Editor-In-Chief</h4>
+																<p class="text-body-secondary">April 2026 - Present</p>
+															</div>
+														</button>
+													</div>
+													<div id="beEIC" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															<ul class="list-group list-group-flush">
+																<li class="list-group-item">
+																	Manage a staff of over 30 student reporters, photographers, editors and designers in
+																	the coverage of Black student life at the University of Maryland, College Park.
+																</li>
+																<li class="list-group-item">
+																	Lead the publication through its acquisition by Maryland Media Inc., including
+																	establishing payroll and documenting various aspects of daily-operation.
+																</li>
+																<li class="list-group-item">
+																	Supplement when necessary in reporting, writing, editing, data visualization,
+																	photography and videography.
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#beManaging"
+															aria-expanded="false"
+															aria-controls="beManaging"
+														>
+															<div class="role">
+																<h4>Managing Editor</h4>
+																<p class="text-body-secondary">August 2024 - April 2026</p>
+															</div>
+														</button>
+													</div>
+													<div id="beManaging" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															<ul class="list-group list-group-flush">
+																<li class="list-group-item">
+																	Led the website migration process from Squarespace to the WordPress CMS. Designed and
+																	developed the site with tools available in WordPress along with HTML, CSS, JavaScript
+																	and PHP.
+																</li>
+																<li class="list-group-item">
+																	Guided staff writers in the development of their stories and managed freelance
+																	pitches.
+																</li>
+															</ul>
+														</div>
+													</div>
+												</div>
+												<div class="accordion-item">
+													<div class="accordion-header">
+														<button
+															class="accordion-button collapsed"
+															type="button"
+															data-bs-toggle="collapse"
+															data-bs-target="#beStaff"
+															aria-expanded="false"
+															aria-controls="beStaff"
+														>
+															<div class="role">
+																<h4>Staff Writer</h4>
+																<p class="text-body-secondary">September 2023 - August 2024</p>
+															</div>
+														</button>
+													</div>
+													<div id="beStaff" class="accordion-collapse collapse" data-bs-parent="#experience">
+														<div class="accordion-body roleDescription">
+															Pitched and wrote hard news and features about Black student life, including the return of
+															Black student organizations post-pandemic and an investigation into police presence in
+															dorms.
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
 
-				<div class="jobTitle">Editor-In-Chief</div>
-				<div class="organization">The Black Explosion</div>
-				<div class="date">May 2026 - Present</div>
-				<p class="description">
-					I manage a 30 person staff tasked with covering topics about and related to the University of Maryland's Black
-					student population. I led the migration of our website from Squarespace to WordPress CMS and created our first
-					newsletter.
-				</p>
-
-				<div class="jobTitle">Reporting Intern</div>
-				<div class="organization">The Washington Informer</div>
-				<div class="date">June 2026 - August 2026</div>
-				<p class="description">
-					I covered community news for a historically Black publication based in South East D.C. My assignments focused
-					on Prince George's County including townhalls on proposed developments and a discussion between gun violence
-					prevention organizations.
-				</p>
-
-				<div class="jobTitle">Reporting Intern</div>
-				<div class="organization">Washington Business Journal</div>
-				<div class="date">June 2025 - August 2025</div>
-				<p class="description">
-					I covered topics concerning business owners in Greater Washington by tracking D.C. deed transfers, attending
-					city council meetings and talking to business owners. I reported on the Smithsonian’s dispute with Congress
-					over the Discovery Space Shuttle, a newly launched retail business incubator in Bowie, Maryland and the D.C.
-					RENTAL Act. I also completed profiles on local businesses and Q&As with business owners.
-				</p>
-
-				<div class="sectionHeader">Education</div>
-
-				<ul id="degrees">
-					<li>Bachelor of Arts, Journalism, University of Maryland College Park, 2027</li>
-					<li>Bachelor of Arts, Cinema and Media Studies, University of Maryland College Park, 2027</li>
-				</ul>
-
-				<div class="sectionHeader">Skills</div>
-
-				<ul id="do">
-					<li>Video Production: Adobe Premiere Pro, Davinci Resolve, Blender 3D, Cameras, Screenwriting</li>
-					<li>Front-end Development: HTML5/CSS3, JavaScript, WordPress</li>
-					<li>Journalism: Local Reporting, Editing Reporters, AP Style</li>
-					<li>Data Analysis: R Studio, Visualizations with Datawrapper and Flourish</li>
-					<li>Broadcast Journalism: Broadcast Cameras, Flowics</li>
-					<li>Graphic Design: Adobe Illustrator, Adobe InDesign</li>
-				</ul>
-			</div>
+				<!--Skills-->
+				<div id="skills" class="scrollAnchor">
+					<section class="paperShadow container-md">
+						<span></span>
+						<h2><span class="underline">Skills</span></h2>
+						<div class="container my-3">
+							<div class="row row-cols-1 row-cols-md-2 g-4 align-content-center">
+								<div class="col">
+									<h4>Video Production</h4>
+									<div class="list-group list-group-flush">
+										<li class="list-group-item">Adobe Premiere Pro</li>
+										<li class="list-group-item">Davinci Resolve</li>
+										<li class="list-group-item">Blender 3D</li>
+										<li class="list-group-item">Cameras</li>
+										<li class="list-group-item">Screenwriting</li>
+									</div>
+								</div>
+								<div class="col">
+									<h4>Front-end Development</h4>
+									<div class="list-group list-group-flush">
+										<li class="list-group-item">HTML/CSS3</li>
+										<li class="list-group-item">JavaScript</li>
+										<li class="list-group-item">WordPress</li>
+									</div>
+								</div>
+								<div class="col">
+									<h4>Data Analysis</h4>
+									<div class="list-group list-group-flush">
+										<li class="list-group-item">R Studio</li>
+										<li class="list-group-item">Datawrapper</li>
+										<li class="list-group-item">Flourish</li>
+									</div>
+								</div>
+								<div class="col">
+									<h4>Graphic Design</h4>
+									<div class="list-group list-group-flush">
+										<li class="list-group-item">Adobe Illustrator</li>
+										<li class="list-group-item">Adobe InDesign</li>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			</main>
 		</div>
 
+		<footer class="footer paperShadow mt-auto py-3 text-center">
+			<p>Find me elsewhere</p>
+			<ul>
+				<li><a href="mailto:razak.diallo05@gmail.com">razak.diallo05@gmail.com</a></li>
+				<li><a href="https://www.linkedin.com/in/razak-diallo-517437276/">LinkedIn</a></li>
+				<li><a href="https://x.com/byrazakd">X</a></li>
+				<li><a href="https://github.com/ZakLems">Github</a></li>
+			</ul>
+		</footer>
+
+		<!--Bootstrap Js-->
 		<script src="https://code.jquery.com/jquery-2.1.3.min.js"></script>
 		<script
 			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
 			integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
 			crossorigin="anonymous"
 		></script>
+
+		<!--Navbar Js-->
+		<script>
+			//I referenced this https://www.geeksforgeeks.org/javascript/introduction-to-intersection-observer/
+
+			const navBar = document.querySelector("#navbar");
+			const hero = document.querySelector("#hero");
+			const container = document.querySelector("main");
+			let isVisible = null;
+			const options = {
+				threshold: 0.3,
+			};
+			const callBack = (entries) => {
+				isVisible = entries[0].isIntersecting;
+				navBar.classList.remove("reveal");
+				if (!isVisible) {
+					navBar.classList.add("reveal");
+				}
+			};
+			const observer = new IntersectionObserver(callBack, options);
+			observer.observe(hero);
+		</script>
 	</body>
 </html>

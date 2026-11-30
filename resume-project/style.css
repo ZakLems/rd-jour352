@@ -1,89 +1,379 @@
 /*Paper Textures from https://www.transparenttextures.com/*/
-
+html {
+	scroll-behavior: smooth; /* Optional: adds smooth scrolling */
+	scroll-padding-top: 5rem;
+}
 body {
-	font-family: "Fira Sans Condensed", sans-serif;
+	font-family: "Newsreader", serif;
+	background-repeat: repeat;
+	background-color: #ffff;
+}
+
+/*Styles for style*/
+.line {
+	border: 2px solid #246f31;
+	clip-path: polygon(0% 60%, 0% 40%, 50% 20%, 100% 40%, 100% 60%, 50% 80%);
+}
+
+.paperShadow {
+	box-shadow: -1px 1px 10px 1px rgba(0, 0, 0, 0.2);
+}
+
+.highlight {
+	color: #246f31;
+	font-weight: 800;
+}
+
+.underline {
+	position: relative;
+	display: inline-block;
+	line-height: 1em;
+}
+
+.underline::after,
+.nav-link:hover span::after,
+.active span::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	bottom: 1px;
+	width: 100%;
+	border: 2px solid #246f31;
+	clip-path: polygon(0% 60%, 0% 40%, 50% 20%, 100% 40%, 100% 60%, 50% 80%);
+}
+
+h1 {
+	font-weight: 600;
+}
+h2 {
+	font-weight: 600;
+}
+h3 {
+	font-weight: 600 !important;
+}
+h4 {
 	font-weight: 400;
 }
-
+/*hero*/
 #hero {
-	position: sticky;
+	text-align: center;
+	height: 90vh;
+	background-image: url("./paper-textures/paper.png");
+	background-color: #faf5f0;
+	position: relative;
 	top: 0;
 	z-index: 0;
-	background-repeat: repeat;
-	mix-blend-mode: multiply;
-	background-image: url("./paper-textures/notebook.png");
-	background-color: #cabaa2;
-	margin: 0;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	align-content: center;
-	gap: 20%;
-	flex-wrap: wrap;
-	color: #001b2e;
+	margin: 5vh 0;
 }
 
-#hero > :first-child {
-	font-family: "Cal Sans", sans-serif;
-	font-style: normal;
-	height: auto;
+#hero h1 {
+	font-family: "Newsreader", serif;
+	font-size: 5em;
+	line-height: 0.5;
+	margin-bottom: 0.3rem;
 }
 
-#navbar {
-	position: fixed;
-	bottom: 0;
-	margin: 0 auto; /* Only centers horizontally not vertically! */
-	left: 0;
-	right: 0;
-	z-index: 100;
-}
-
-#navbar ul {
-	font-size: 2.5em;
-}
-
-@media (max-width: 575px) {
-	#navbar ul {
-		font-size: 1.2em !important;
-	}
-
-	#navbar a {
-		padding: 0.2rem;
-	}
-}
-
-#navbar a {
-	position: relative;
-	color: #001b2e;
-	text-decoration: none;
-}
-
-.navbar-toggler {
-	color: #001b2e;
-	padding: 0.2em;
-	border: 2px dashed #001b2e;
-	border-radius: 1em;
-	background-image: url("./paper-textures/notebook.png");
-	background-color: #b4b2af;
-	background-size: 2%;
-}
-
-.navbar-toggler:focus {
-	outline: auto;
-	box-shadow: none;
-	border: 2px solid #001b2e;
-}
-
-/* Underline animation */
-
-#content {
-	width: 60%;
+#hero .line {
+	display: block;
+	width: 50%;
 	margin: 0 auto;
 }
 
-#na {
-	background-image: url("./paper-textures/project-paper.png");
-	background-color: #a19783;
-	box-shadow: 0 0px 60px -3px rgba(0, 0, 0, 0.5);
-	isolation: isolate;
+#hero h2 {
+	font-size: 1.4em;
+	margin-top: 0.3rem;
+}
+
+/*Hero Nav*/
+#hero .nav {
+	width: 50%;
+	margin: 1rem auto;
+}
+
+#hero .nav-link {
+	color: black;
+	font-size: 1em;
+}
+
+@media (max-width: 992px) {
+	#hero > div {
+		width: 100%;
+	}
+	#hero h1 {
+		font-size: 2.5em;
+	}
+	#hero h2 {
+		font-size: 0.7em;
+	}
+	#hero .line {
+		display: block;
+		width: 100%;
+		margin: 0 auto;
+	}
+	#hero .nav-link {
+		color: black;
+		font-size: 1em;
+	}
+}
+
+/*Navbar*/
+nav.navbar {
+	background-image: url("./paper-textures/beige-paper.png");
+	background-color: #faf5f0;
+	box-shadow: 0 2px 2px 1px rgba(0, 0, 0, 0.5);
+	width: 100%;
+	transition: all 0.1s ease-in-out allow-discrete;
+
+	display: none;
+
+	/*https://dev.to/kevinbism/css-animation-with-display-none-4pan*/
+	&.reveal {
+		opacity: 1;
+		display: block;
+	}
+}
+
+@starting-style {
+	nav.navbar.reveal {
+		visibility: hidden;
+		opacity: 0;
+	}
+}
+.navbar-brand {
+	font-family: "Newsreader", serif;
+	font-size: 2em;
+	font-weight: 600;
+	text-align: center;
+	line-height: 0.8;
+	margin-bottom: 0.3rem;
+}
+
+.navbar-brand .line {
+	display: block;
+	width: 100%;
+	margin: 0 auto;
+}
+
+.nav-link {
+	color: black;
+	border-bottom: 2px solid transparent;
+	transition: border-color 0.2s ease;
+	padding-bottom: 0.1em;
+}
+
+.nav-link span {
+	position: relative;
+}
+
+.nav-link:hover {
+	font-weight: 600;
+}
+
+.active {
+	font-weight: 600;
+}
+
+.navbar-toggler {
+	border: none;
+	border-radius: 0;
+	line-height: 0.3;
+}
+
+.navbar-toggler i {
+	font-size: 1.75rem;
+	color: #246f31;
+}
+
+/*Main Content Styles*/
+main {
+	margin-bottom: 10rem;
+}
+.scroll-anchor {
+	position: relative; /* Never sticks, so its coordinates never lie */
+}
+section {
+	z-index: 1;
+	position: sticky;
+	top: -50%;
+	padding-top: 4rem;
+	padding-bottom: 4rem;
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-height: 80vh;
+
+	scroll-margin-top: 3rem;
+}
+
+section > h2 {
+	text-align: center;
+}
+
+/*About*/
+
+#about > section {
+	background-color: #adaeab;
+	background-image: url("./paper-textures/notebook.png");
+	min-height: 80vh;
+	justify-content: center;
+	transform: translate(-1.3%);
+}
+
+#about .lead {
+	font-weight: 400;
+	font-size: 1.7rem;
+}
+
+#about .taped {
+	rotate: -2deg;
+	padding: 2%;
+	background-image: url("./paper-textures/paper.png");
+	background-color: #faf5f0;
+	margin: 2em;
+}
+
+/*
+Taped photo
+adapted this part https://css-tricks.com/using-css-corner-shape-for-folded-corners/#:~:text=right%2Dshape%3A%20bevel%3B%0A%7D-,Step%203,-%3A%20Creating%20the%20flip learned about variables https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties 
+*/
+.taped {
+	position: relative;
+	--background-color: rgba(245, 245, 220, 0.731);
+	--w: 50%;
+	--h: 11%;
+}
+.taped::before {
+	position: absolute;
+	content: "";
+	display: block;
+	background: var(--background-color);
+	width: var(--w);
+	height: var(--h);
+	transform: rotate(26deg) translate(110%, -300%);
+}
+.taped::after {
+	position: absolute;
+	content: "";
+	display: block;
+	background: var(--background-color);
+	width: var(--w);
+	height: var(--h);
+	transform: rotate(20deg) translate(-40%, 0%);
+}
+
+/* Experience Section */
+#experience > section {
+	background-color: #f0f0eb;
+	background-image: linear-gradient(rgba(255, 255, 255, 0.5)), url("./paper-textures/graphy-dark.png");
+	background-position: 2em;
+	background-size: 5rem;
+	transform: translate(1%, -1%);
+	background-position: top center;
+}
+.organization {
+	background-color: #eeeaad;
+	background-size: 200%;
+	box-shadow: -1px 6px 6px 1px rgba(0, 0, 0, 0.2);
+
+	--bs-card-cap-bg: rgba(var(--bs-body-color-rgb), 0);
+	--bs-card-border-radius: 0;
+	--bs-card-inner-border-radius: 0;
+	--bs-card-border-color: transparent;
+	--bs-card-border-width: 2px;
+}
+
+.organization .accordion {
+	--bs-accordion-bg: transparent;
+	--bs-accordion-border-color: #246f30;
+	--bs-accordion-border-width: 1px;
+
+	--bs-accordion-btn-padding-x: 0.3rem;
+	--bs-accordion-btn-padding-y: 0.4rem;
+	--bs-accordion-body-padding-x: 0.1rem;
+	--bs-accordion-body-padding-y: 0.5rem;
+
+	--bs-accordion-btn-focus-box-shadow: unset;
+	--bs-accordion-active-bg: transparent;
+	--bs-heading-color: black;
+	--bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+.list-group-item {
+	--bs-list-group-item-padding-x: 0.4rem;
+	--bs-list-group-item-padding-y: 0.4rem;
+	--bs-list-group-bg: transparent;
+	--bs-list-group-border-color: #246f3064;
+}
+
+.organization .card-header {
+	height: 3.5rem;
+	border-bottom: #246f30 solid 2px;
+}
+.organization .card-header h3 {
+	text-align: center;
+	margin-bottom: 0.2em;
+}
+.organization .card-header p {
+	text-align: center;
+	font-size: 0.7rem;
+	margin-bottom: 0;
+}
+
+.organization .card-body {
+	padding: 0.2rem 0.2rem;
+}
+
+.role {
+	display: block;
+}
+.role h4 {
+	font-size: 1rem;
+	margin-bottom: 0.2em;
+}
+.role p {
+	font-size: 0.6rem;
+	margin-bottom: 0.2em;
+}
+.roleDescription {
+	font-size: 0.74rem;
+}
+
+/*Skills*/
+#skills > section {
+	background-color: #f6f5e7;
+	background-image: url("./paper-textures/beige-paper.png"), url("./paper-textures/beige-paper.png");
+	background-position: 2em;
+	transform: translate(-1%, -1%);
+}
+#skills h4 {
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+footer {
+	background-image: url("./paper-textures/paper.png");
+	background-color: #faf5f0;
+	color: #246f30;
+}
+
+footer p {
+	margin-bottom: 0.5em;
+	font-weight: 500;
+}
+
+footer ul {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+}
+
+footer li {
+	display: inline-block;
+	padding: 0 2px;
+	font-size: 0.8rem;
+}
+
+footer a {
+	color: inherit;
 }
