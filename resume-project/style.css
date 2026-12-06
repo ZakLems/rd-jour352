@@ -66,6 +66,17 @@ h4 {
 	margin: 5vh 0;
 }
 
+#hero #pdf a {
+	position: absolute;
+	float: left;
+	top: 0;
+	color: grey;
+}
+
+#hero #pdf a:hover {
+	color: black;
+}
+
 #hero h1 {
 	font-family: "Newsreader", serif;
 	font-size: 5em;
