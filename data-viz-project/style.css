@@ -1,11 +1,22 @@
 * {
 	font-family: "Besley", serif;
 	font-style: normal;
+	--gold: #ffcf50ff;
+	--orange: #ff5a29ff;
+	--red: rgb(143, 43, 43);
+	--white: #e6e3dcff;
+	--grey: #6b6b6bff;
+	--black: rgb(33, 33, 33);
+}
+
+body {
+	background-color: var(--white);
 }
 
 #content {
-	width: 60%;
+	width: 75%;
 	margin: 0 auto;
+	color: var(--black);
 }
 
 h1 {
@@ -29,10 +40,28 @@ h3 {
 	font-weight: 500;
 }
 
+em {
+	font-style: italic;
+}
+
+a:link {
+	color: var(--orange);
+}
+
 /*Images*/
 figure {
 	width: 85%;
-	margin: 20px auto;
+	margin: 15px;
+}
+
+.chart {
+	background-color: var(--black);
+	padding: 1em;
+	width: 60%;
+}
+
+.chart iframe {
+	color-scheme: dark;
 }
 
 figure img {
@@ -47,16 +76,26 @@ figcaption {
 
 /*Block Quotes*/
 blockquote {
-	border-left: 5px solid black;
+	background-color: var(--black);
 	text-align: left;
 	padding: 5px 15px;
+	margin-right: 15px;
 	width: 60%;
+	float: left;
+	box-shadow: -5px 5px var(--orange);
 }
 
 blockquote .bq-quote {
-	font-size: 2em;
+	font-size: 1.3em;
 	font-style: italic;
 	margin-bottom: 5px;
+	color: var(--white);
+}
+
+.bq-quote strong {
+	color: var(--orange);
+	font-style: italic;
+	font-weight: 400;
 }
 
 blockquote .bq-attr {
@@ -64,8 +103,176 @@ blockquote .bq-attr {
 	font-weight: 450;
 	margin-bottom: 1px;
 	margin-top: 5px;
+	color: var(--gold);
 }
 
 div:last-child {
 	margin-bottom: 10px;
+}
+
+#topper {
+	background-color: var(--orange);
+}
+
+#topper .row {
+	height: 100vh;
+	padding: 1rem;
+}
+
+.intro > div {
+	align-self: center;
+	width: 50%;
+}
+.zoomingIn {
+	grid-template-columns: repeat(7, 1fr) !important;
+}
+#viz > div {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 0.5rem;
+	width: 100%;
+}
+
+.execution {
+	background-color: var(--white);
+	aspect-ratio: 1 / 1;
+}
+
+.scrollText {
+	flex: 1;
+	color: var(--white);
+}
+
+.scrollText h1 {
+	text-align: center;
+	width: 100%;
+	padding: 1em;
+	background-color: var(--black);
+}
+
+.scrollText h2 {
+	margin: 0.5em auto;
+	text-align: center;
+	width: fit-content;
+	padding: 0.5em;
+	background-color: var(--red);
+}
+
+#header > .text > * {
+	background-color: var(--black);
+	color: var(--white);
+	padding: 0.2em;
+	width: fit-content;
+}
+
+#header h1 {
+	width: 100%;
+	font-size: 2.7em;
+}
+
+#header em {
+	font-size: 0.7em;
+}
+
+.section-lead {
+	font-weight: bold;
+	font-size: 1.2em;
+}
+
+.section-lead::before {
+	display: block;
+	content: "";
+	width: 100%;
+	margin: 1em 0;
+	border-top: 2px solid var(--orange);
+}
+
+footer {
+	background-color: var(--black);
+	color: var(--white);
+}
+
+@media (max-width: 991.98px) {
+	#content {
+		width: 100%;
+	}
+
+	.intro h1 {
+		font-size: 2em;
+	}
+
+	#header {
+		flex-direction: column-reverse;
+		align-content: center;
+		text-align: center;
+		justify-content: center;
+	}
+	#header div {
+		width: 80%;
+	}
+	#header h1 {
+		font-size: 1.7em;
+	}
+
+	#byline {
+		margin: 0 auto;
+	}
+
+	.chart {
+		float: none !important;
+		width: 95%;
+		box-shadow: inset 0 0 0 5px var(--orange) !important;
+	}
+
+	figcaption {
+		opacity: 60%;
+		text-align: left;
+		font-size: 0.8em;
+	}
+
+	blockquote {
+		text-align: left;
+	}
+
+	blockquote .bq-quote {
+		font-size: 0.9em;
+	}
+
+	blockquote .bq-attr {
+		font-size: 0.7em;
+	}
+}
+@media (min-width: 0) and (max-width: 767px) {
+	#header p {
+		font-size: 0.8em;
+	}
+
+	#header h1 {
+		font-size: 1.8em;
+	}
+
+	#topper .row {
+		height: 100vh;
+		justify-content: center;
+	}
+
+	.scrollText {
+		flex: 0;
+	}
+
+	.intro {
+		flex-direction: column;
+	}
+
+	.intro > div {
+		width: 100%;
+	}
+
+	.empty {
+		padding-bottom: 90%;
+	}
+
+	.intro h1 {
+		font-size: 1.5em;
+	}
 }
